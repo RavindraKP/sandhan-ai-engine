@@ -1,0 +1,25 @@
+project_name: "Sandhan-UPSC-Production"
+version: "2.2.0"
+
+paths:
+  raw_questions: "data/raw/questions_pyqs.csv"
+  interactions: "data/raw/data_sandhan_1.csv"
+  taxonomy: "data/raw/section_sub_section_topic_mapping.csv"
+  
+  processed_dir: "data/processed/"
+  master_bank: "data/processed/master_question_bank.csv"
+  mappings: "data/processed/mappings.pkl"
+  graph_tensors: "data/processed/graph_data.pt"
+  cluster_model: "data/processed/cluster_model.pkl"
+  saved_weights: "best_model.pth"
+
+# ... Model Settings
+model:
+  hidden_dim: 128
+  learning_rate: 0.005    # <--- LOWERED from 0.01 to prevent crashing
+  epochs: 60              # Lowered to 50 (since we won't crash, we converge faster)
+  batch_size: 4096
+# ...
+
+engine:
+  calibration_q_count: 10

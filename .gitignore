@@ -1,0 +1,16 @@
+data/
+__pycache__/
+*.pt
+*.pkl
+.DS_Store
+Sandhan Data/
+*.csv
+*.xlsx
+*.docx
+*.pth
+data/raw/
+data/
+Sandhan Data/
+*.csv
+*.pkl
+*.pth
